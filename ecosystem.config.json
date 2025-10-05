@@ -1,0 +1,17 @@
+{
+  "apps": [
+    {
+      "name": "buybee-api",
+      "script": "npm run start",
+      "exec_mode": "fork",
+      "instances": 1,
+      "node_args": "--max-old-space-size=12000",
+      "autorestart": true,
+      "watch": false,
+      "time": true,
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  ]
+}

@@ -16,7 +16,7 @@ pids/
 
 # Environment variables
 .env
-.env.*
+.env.development
 
 # Debug
 debug.log
